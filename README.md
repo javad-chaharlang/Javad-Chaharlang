@@ -1,170 +1,206 @@
 <h1 align="center">Javad Chaharlang, PhD</h1>
 
 <p align="center">
-  <strong>Quantum Computing Research Scientist | Quantum Machine Learning | Quantum Signal Processing | Quantum Information Security & Cryptography</strong>
+  <strong>Quantum Computing Researcher · Quantum Machine Learning · Quantum Signal Processing</strong>
+</p>
+
+<p align="center">
+  Quantum Information Security & Cryptography · AI for Quantum · Agentic AI Development
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/javad-chaharlang-phd-7b417555/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
   <a href="https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+    <img src="https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar publications" />
   </a>
   <a href="https://orcid.org/0000-0001-9558-8414">
-    <img src="https://img.shields.io/badge/ORCID-0000--0001--9558--8414-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" />
+    <img src="https://img.shields.io/badge/ORCID-Research_Profile-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID research profile" />
   </a>
 </p>
 
----
+## About Me
 
-## Research Profile
+I am an **independent researcher with a PhD in Computer Engineering**, working in **quantum computing, quantum machine learning, and quantum representations and processing of digital signals**.
 
-I am an **independent Research Scientist with a PhD in Computer Engineering**, specializing in **Quantum Computing, Quantum Machine Learning (QML), Quantum Signal Processing, and Quantum Information Security**.
+My research connects signal encoding, learning algorithms, and secure information processing, particularly for audio and multimedia data. My interests include **quantum information security, cryptography, steganography, steganalysis, and watermarking**, alongside hybrid quantum–classical learning.
 
-My research focuses on the **quantum-native representation, processing, and analysis of digital signals**, with particular interests in quantum signal encoding, quantum feature representation, quantum-enhanced classification, quantum audio and multimedia processing, secure information processing, and hybrid quantum–classical learning.
+I bring more than **15 years of combined experience in university teaching, academic research, and technical projects**. My background in machine learning, digital signal processing, time-series analysis, optimization, and computational modeling supports my quantum research.
 
-I am particularly interested in developing methods that are **reproducible, resource-aware, and meaningful for current NISQ-era quantum systems**, including circuit-level validation, reconstruction analysis, resource estimation, and noise-aware evaluation.
+I am expanding my research toward **AI for Quantum**, while developing practical experience in **Agentic AI engineering** through personal software projects. My goal is to build and evaluate agentic systems for diverse scientific and operational applications.
 
-With more than **15 years of combined research, university teaching, scientific writing, and technical project experience**, I bring a strong classical foundation in machine learning, deep learning, signal processing, time-series analysis, optimization, and computational modeling to the design and evaluation of quantum and hybrid learning systems.
+## Research and Development Focus
 
-My peer-reviewed record includes **three first-author journal articles** in quantum audio, steganography/steganalysis, information security, and machine learning, together with collaborative research in hybrid quantum–classical medical imaging.
+| Area | Focus |
+|---|---|
+| **Quantum Computing & QML** | Quantum feature representations, kernels, variational circuits, and hybrid quantum–classical learning |
+| **Quantum Signal Processing** | Quantum representations of classical signals, circuit preparation, reconstruction, and transform-based audio and multimedia processing |
+| **Information Security & Cryptography** | Secure signal processing, quantum audio steganography and steganalysis, watermarking, and robustness analysis |
+| **AI for Quantum** | An expanding research direction in learning-based configuration selection, circuit optimization, and experimental decision support |
+| **Agentic AI Development** | Tool integration, structured workflows, persistent state, human oversight, and evaluation across different applications |
 
----
-
-## Research Focus
-
-- **Quantum Computing and Quantum Machine Learning**
-- **Quantum Signal Processing and Quantum Signal Representation**
-- **Quantum Information Security and Cryptography**
-- **Quantum Audio and Secure Multimedia Processing**
-- **Quantum Feature Maps, Kernels, Variational Circuits, QNNs, and QCNNs**
-- **Hybrid Quantum–Classical Learning Systems**
-- **NISQ-Aware, Noise-Aware, and Reproducible Quantum Computing**
-
----
-
-## Featured Research Project
+## Featured Projects
 
 ### [Quantum Signal Encoding Benchmarks](https://github.com/javad-chaharlang/quantum-signal-encoding-benchmarks)
 
-A reproducible research platform for implementing, validating, and critically benchmarking **quantum representations of classical signals with Qiskit**.
+A **Qiskit-based research project** for implementing, validating, and benchmarking quantum representations of classical signals.
 
-The project starts from primary-paper reproduction and circuit-level validation, then evaluates **representation semantics, reconstruction behavior, resource requirements, and noise sensitivity** before moving toward downstream quantum machine learning and security applications.
+The current work includes **QRDA, FRQA, and QRDS** quantum audio representations, with continuing development of additional representations and comparative experiments.
 
-| Representation | Status | Research Role |
-|---|---|---|
-| **QRDA** | Completed | Unsigned/sample-addressed quantum audio baseline |
-| **FRQA** | Released in v0.3.0 | Direct signed-integer quantum audio baseline |
-| **QRDS** | Completed on `main` | Signed fixed-point / fractional baseline |
-| **QRMA** | Current development | Multichannel signed-integer representation |
+The project examines:
 
-### Research Trajectory
+- State definitions and circuit-preparation procedures.
+- Exact-state validation and measurement-based reconstruction.
+- Representation semantics, precision, and signal-loading costs.
+- Circuit depth, gate counts, and transpilation overhead.
+- Measurement requirements and simulator-based noise sensitivity.
+- Reproducibility through documented configurations, scripts, and results.
 
-**Validated Signal Representations → Representation Suitability → Quantum Information Hiding → Quantum Machine Learning → Quantum Steganalysis → Secure Quantum Medical Imaging**
+These foundations support further research in **representation suitability, quantum machine learning, information hiding, steganalysis, and secure multimedia processing**.
 
-The repository follows a strict research principle: a quantum signal representation is not considered complete until its **state definition, circuit preparation, decoding procedure, reconstruction accuracy, resource requirements, and noise sensitivity** have been evaluated.
+**Methodological principle:** evaluate what an encoding preserves, how it is prepared and decoded, and what resources it requires before making claims about downstream usefulness.
 
----
+[Explore the repository](https://github.com/javad-chaharlang/quantum-signal-encoding-benchmarks) · [Read the research roadmap](https://github.com/javad-chaharlang/quantum-signal-encoding-benchmarks/blob/main/ROADMAP.md)
 
-## Current Research Directions
+### [Scholarly Manuscript Revision Agent](https://github.com/javad-chaharlang/scholarly-manuscript-revision-agent)
 
-- **Quantum Signal Representation:** comparative analysis of signed/unsigned, integer/fixed-point, single-channel/multichannel, and basis/probability-based quantum signal encodings.
+An **active personal development project** for structured manuscript revision and responses to editors and reviewers.
 
-- **Quantum Machine Learning:** quantum kernels, feature maps, QSVM, QKNN, variational quantum circuits, quantum neural networks, QCNNs, and quantum-enhanced classification.
+The project combines a local **Streamlit interface**, deterministic workflow stages, and optional **Codex CLI semantic tasks**.
 
-- **Quantum Signal Processing:** QFT-, QHWT/QDWT-, and QWPT-based time–frequency and multiresolution representations for audio and multimedia data.
+Development focuses on:
 
-- **Quantum Information Security:** steganography, steganalysis, watermarking, secure feature processing, and robustness under noise and attacks.
+- Reviewer-comment extraction and structured revision planning.
+- Comment-to-revision traceability.
+- Persistent project state and audit records.
+- Tool integration and structured output validation.
+- Explicit human approval for semantic processing and workflow transitions.
+- Document preparation and quality-assurance workflows.
 
-- **Hybrid Quantum–Classical Learning:** quantum-enhanced representation and classification for complex data, including biomedical applications.
+This project provides practical experience in designing agentic workflows. I am developing these skills for **broader applications in document processing, data analysis, and operational automation**.
 
-- **Reproducible Quantum Research:** simulator-based validation, comparative baselines, ablation studies, circuit-resource analysis, and NISQ-aware experimentation.
+**Status:** under active development. Reliability and suitability for a particular use case require evaluation on representative tasks.
 
----
+**Data handling:** a local interface does not imply entirely local processing. Optional semantic tasks transmit the approved context for processing. Private manuscripts, credentials, and project workspaces must remain outside the public repository.
+
+[Explore the repository](https://github.com/javad-chaharlang/scholarly-manuscript-revision-agent)
+
+## Directions I Am Developing
+
+### AI for Quantum
+
+I am interested in using classical AI and machine learning to improve quantum research workflows, including:
+
+- Selecting signal representations and circuit configurations under resource constraints.
+- Predicting reconstruction quality and noise sensitivity.
+- Comparing configuration-selection methods under equal evaluation budgets.
+- Supporting experiment selection and analysis.
+
+These are developing research directions. New results will be presented with appropriate baselines, independent evaluation, and explicit resource accounting.
+
+### Agentic AI Engineering
+
+I am building experience in:
+
+- Connecting language models to tools through explicit input/output contracts.
+- Managing workflow state, execution history, and recovery from failures.
+- Designing human review and approval mechanisms.
+- Evaluating task completion, output quality, latency, cost, and human correction effort.
+- Reusing workflow components across different application domains.
+
+Research tooling is one application of this work; my broader interest is in **reliable, adaptable agentic systems**.
 
 ## Selected Peer-Reviewed Publications
 
 1. **Chaharlang, J.**, Mosleh, M., & Rasouli-Heikalabad, S. (2024).  
    [Quantum Reversible Audio Steganalysis Using Quantum Schmidt Decomposition and Quantum Support Vector Machine](https://doi.org/10.1016/j.jisa.2024.103755).  
-   *Journal of Information Security and Applications, 82*, 103755. **First author.**
+   *Journal of Information Security and Applications, 82*, 103755.
 
 2. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).  
    [A Novel Quantum Audio Steganography–Steganalysis Approach Using LSFQ-Based Embedding and QKNN-Based Classifier](https://doi.org/10.1007/s00034-020-01345-6).  
-   *Circuits, Systems, and Signal Processing, 39*(8), 3925–3957. **First author.**
+   *Circuits, Systems, and Signal Processing, 39*(8), 3925–3957.
 
 3. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).  
    [A Novel Quantum Steganography–Steganalysis System for Audio Signals](https://doi.org/10.1007/s11042-020-08694-z).  
-   *Multimedia Tools and Applications, 79*(25), 17551–17577. **First author.**
+   *Multimedia Tools and Applications, 79*(25), 17551–17577.
 
 4. Salehi, S. A., Naderi, H., Asghari, S. A., **Chaharlang, J.**, & Savaria, Y. (2026).  
    [Hybrid Quantum–Classical Architectures in Medical Imaging: A Taxonomy-Based Survey of COVID-19 Models](https://doi.org/10.3390/quantum8020054).  
-   *Quantum Reports, 8*(2), 54. **Contributing author.**
+   *Quantum Reports, 8*(2), 54.
 
-[View full publication record on Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en)
+[View my publication record on Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en)
 
----
-
-## Methods and Research Stack
+## Methods and Tools
 
 | Area | Methods and Tools |
 |---|---|
-| **Quantum Computing** | Qiskit, Qiskit Aer, Qiskit Machine Learning, PennyLane, circuit simulation, transpilation, resource analysis |
-| **Quantum Machine Learning** | Quantum kernels, feature maps, QSVM, QKNN, VQC, QNN, QCNN, hybrid quantum–classical workflows |
-| **Quantum Signal Processing & Security** | QFT, QHWT/QDWT, QWPT, quantum audio representations, steganography, steganalysis, watermarking |
-| **Classical ML Foundation** | Python, PyTorch, TensorFlow, scikit-learn, NumPy, SciPy, pandas, MATLAB |
-| **Research Workflow** | Git/GitHub, Jupyter, Google Colab, LaTeX/Overleaf, experiment design, ablation analysis, reproducible simulation |
+| **Quantum Computing** | Qiskit, Qiskit Aer, PennyLane, circuit simulation, transpilation, and resource analysis |
+| **Quantum Machine Learning** | Quantum kernels, feature maps, QSVM, QKNN, variational circuits, QNNs, QCNNs, and hybrid models |
+| **Signal Processing & Security** | Quantum audio representations, QFT, wavelet-based methods, feature extraction, steganography, steganalysis, and watermarking |
+| **Classical AI & Scientific Computing** | Python, PyTorch, TensorFlow, scikit-learn, NumPy, SciPy, pandas, and MATLAB |
+| **Agentic Application Development** | Streamlit, Codex CLI integration, structured workflows, persistent records, output validation, and human approval |
+| **Research Workflow** | Git/GitHub, Jupyter, LaTeX/Overleaf, experimental design, ablation studies, and reproducible reporting |
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white" alt="Qiskit" />
-  <img src="https://img.shields.io/badge/PennyLane-Quantum%20ML-111111?style=flat-square" alt="PennyLane" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-</p>
+## Research Practice
 
----
+I aim to make my computational work inspectable and reproducible by:
 
-## Supporting Classical AI & Computational Research
+- Connecting reported results to code, configurations, and recorded experiments.
+- Distinguishing reproduced methods from original contributions.
+- Separating simulator findings, calibration-derived noise models, and real-hardware results.
+- Reporting preparation, execution, measurement, and reconstruction costs where relevant.
+- Using appropriate classical baselines and documenting limitations.
+- Keeping development goals separate from demonstrated capabilities.
+- Protecting unpublished research and private project data.
 
-My earlier and complementary public projects provide the classical computational foundation for my quantum and hybrid research:
+## Supporting AI and Computational Projects
 
-- [**Diesel-Engine Fault Diagnosis with Machine Learning**](https://github.com/javad-chaharlang/Diagnosis-and-classification-of-diesel-engine-component-defects-with-machine-learning) — Sensor and time-series classification for component-fault diagnosis.
+My complementary projects reflect the classical foundations of my quantum and AI work:
 
-- [**Intrusion Detection in Software-Defined Networks**](https://github.com/javad-chaharlang/Intrusion-Detection-System-Software-Defined-Networking) — Machine-learning-based network-traffic analysis and attack classification.
+- [**Diesel-Engine Fault Diagnosis with Machine Learning**](https://github.com/javad-chaharlang/Diagnosis-and-classification-of-diesel-engine-component-defects-with-machine-learning)  
+  Machine learning for sensor-data analysis and component-fault classification.
 
-- [**Influential-Node Identification in Complex Networks**](https://github.com/javad-chaharlang/Influential-Nodes-Identification-in-Complex-Networks) — Centrality-driven analysis of influential nodes in complex and social networks.
+- [**Intrusion Detection in Software-Defined Networks**](https://github.com/javad-chaharlang/Intrusion-Detection-System-Software-Defined-Networking)  
+  Network-traffic analysis and attack classification.
 
-- [**Community Detection in Social Networks**](https://github.com/javad-chaharlang/community-detection-in-social-networks) — Graph-based community-structure analysis.
+- [**Influential-Node Identification in Complex Networks**](https://github.com/javad-chaharlang/Influential-Nodes-Identification-in-Complex-Networks)  
+  Computational analysis of influential nodes in complex and social networks.
 
-- [**Metaheuristic/ANN-Based MPPT for Photovoltaic Systems**](https://github.com/javad-chaharlang/Metaheuristic-ANN-algorithms-for-maximum-power-point-tracking-of-the-photovoltaic-system) — Intelligent maximum-power-point tracking using neural networks and metaheuristic optimization.
+- [**Community Detection in Social Networks**](https://github.com/javad-chaharlang/community-detection-in-social-networks)  
+  Graph-based analysis of community structure.
 
----
+- [**Metaheuristic/ANN-Based MPPT for Photovoltaic Systems**](https://github.com/javad-chaharlang/Metaheuristic-ANN-algorithms-for-maximum-power-point-tracking-of-the-photovoltaic-system)  
+  Neural-network and optimization methods for maximum-power-point tracking.
 
-## Academic Background & Teaching
+## Teaching and Academic Experience
 
-Alongside my research, I have extensive university teaching experience in **Computer Engineering, Artificial Intelligence, Machine Learning, Data Mining, Deep Learning, Signal Processing, Feature Selection and Extraction, and Cloud Computing**.
+Alongside my research, I teach Computer Engineering, Artificial Intelligence, and Data Science.
 
-My teaching and supervision emphasize **research-oriented learning, reproducible experimentation, scientific computing, model evaluation, and practical implementation**.
+My teaching areas include:
 
----
+- Artificial Intelligence and Machine Learning.
+- Data Mining and Deep Learning.
+- Feature Selection and Extraction.
+- Digital Signal Processing.
+- Programming and Computer Architecture.
+- Cloud Computing and advanced computing topics.
+
+My teaching emphasizes **experimental design, model evaluation, practical implementation, and reproducible scientific computing**.
 
 ## Collaboration and Opportunities
 
-I am open to international opportunities as a **Quantum Computing Research Scientist, Quantum Machine Learning Researcher, Postdoctoral Researcher, Research Fellow, or Quantum R&D Scientist**, including on-site, hybrid, and remote positions.
+I welcome international research collaborations and R&D opportunities involving:
 
-I am particularly interested in research collaborations involving:
+- Quantum computing and quantum machine learning.
+- Quantum signal representation and processing.
+- Quantum information security and cryptography.
+- AI-assisted quantum methods and experiments.
+- Applied AI and agentic workflow development.
 
-- Quantum Machine Learning
-- Quantum Signal Processing
-- Quantum Information Security and Cryptography
-- Quantum Audio and Secure Multimedia Processing
-- Hybrid Quantum–Classical Computing
-- NISQ-Aware and Reproducible Quantum Research
+My target research roles include **Quantum Computing Research Scientist, Quantum Research Engineer, QML Researcher, Research Fellow, and suitable postdoctoral positions**.
 
----
+For applied and agentic AI collaborations, my current projects provide a starting point for discussing scope, technical fit, and evaluation requirements.
 
 ## Connect
 
@@ -172,7 +208,3 @@ I am particularly interested in research collaborations involving:
 - [Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en)
 - [ORCID](https://orcid.org/0000-0001-9558-8414)
 - [ResearchGate](https://www.researchgate.net/profile/Javad-Chaharlang)
-
-<p align="center">
-  <b>Quantum Computing Research Scientist | Quantum Machine Learning | Quantum Signal Processing | Quantum Information Security & Cryptography</b>
-</p>
