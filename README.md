@@ -109,23 +109,23 @@ Research tooling is one application of this work; my broader interest is in **re
 
 ## Selected Peer-Reviewed Publications
 
-1. **Chaharlang, J.**, Mosleh, M., & Rasouli-Heikalabad, S. (2024).  
-   [Quantum Reversible Audio Steganalysis Using Quantum Schmidt Decomposition and Quantum Support Vector Machine](https://doi.org/10.1016/j.jisa.2024.103755).  
-   *Journal of Information Security and Applications, 82*, 103755.
-
-2. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).  
-   [A Novel Quantum Audio Steganography–Steganalysis Approach Using LSFQ-Based Embedding and QKNN-Based Classifier](https://doi.org/10.1007/s00034-020-01345-6).  
-   *Circuits, Systems, and Signal Processing, 39*(8), 3925–3957.
-
-3. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).  
-   [A Novel Quantum Steganography–Steganalysis System for Audio Signals](https://doi.org/10.1007/s11042-020-08694-z).  
-   *Multimedia Tools and Applications, 79*(25), 17551–17577.
-
-4. Salehi, S. A., Naderi, H., Asghari, S. A., **Chaharlang, J.**, & Savaria, Y. (2026).  
+1. Salehi, S. A., Naderi, H., Asghari, S. A., **Chaharlang, J.**, & Savaria, Y. (2026).  
    [Hybrid Quantum–Classical Architectures in Medical Imaging: A Taxonomy-Based Survey of COVID-19 Models](https://doi.org/10.3390/quantum8020054).  
    *Quantum Reports, 8*(2), 54.
 
-[View my publication record on Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en)
+2. **Chaharlang, J.**, Mosleh, M., & Rasouli-Heikalabad, S. (2024).  
+   [Quantum Reversible Audio Steganalysis Using Quantum Schmidt Decomposition and Quantum Support Vector Machine](https://doi.org/10.1016/j.jisa.2024.103755).  
+   *Journal of Information Security and Applications, 82*, 103755.
+
+3. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).  
+   [A Novel Quantum Audio Steganography–Steganalysis Approach Using LSFQ-Based Embedding and QKNN-Based Classifier](https://doi.org/10.1007/s00034-020-01345-6).  
+   *Circuits, Systems, and Signal Processing, 39*(8), 3925–3957.
+
+4. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).  
+   [A Novel Quantum Steganography–Steganalysis System for Audio Signals](https://doi.org/10.1007/s11042-020-08694-z).  
+   *Multimedia Tools and Applications, 79*(25), 17551–17577.
+
+[View my full publication record on Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en)
 
 ## Methods and Tools
 
