@@ -1,210 +1,111 @@
-<h1 align="center">Javad Chaharlang, PhD</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Quantum Computing Researcher · Quantum Machine Learning · Quantum Signal Processing</strong>
-</p>
+<img src="assets/research-identity.svg" alt="Javad Chaharlang, PhD — Quantum Computing, Quantum Machine Learning, Quantum Signal Processing and Information Security" width="100%">
 
-<p align="center">
-  Quantum Information Security & Cryptography · AI for Quantum · Agentic AI Development
-</p>
+[**LinkedIn**](https://www.linkedin.com/in/javad-chaharlang-phd-7b417555/) · [**Google Scholar**](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en) · [**ORCID**](https://orcid.org/0000-0001-9558-8414) · [**ResearchGate**](https://www.researchgate.net/profile/Javad-Chaharlang)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/javad-chaharlang-phd-7b417555/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-  </a>
-  <a href="https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar publications" />
-  </a>
-  <a href="https://orcid.org/0000-0001-9558-8414">
-    <img src="https://img.shields.io/badge/ORCID-Research_Profile-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID research profile" />
-  </a>
-</p>
+</div>
 
-## About Me
+## Flagship project — Quantum Signal Lab
 
-I am an **independent researcher with a PhD in Computer Engineering**, working in **quantum computing, quantum machine learning, and quantum representations and processing of digital signals**.
+<a href="https://javad-chaharlang.github.io/quantum-signal-lab/"><img src="assets/quantum-signal-lab.svg" alt="Quantum Signal Lab — six validated representations, six executable notebooks and two learning languages" width="100%"></a>
 
-My research connects signal encoding, learning algorithms, and secure information processing, particularly for audio and multimedia data. My interests include **quantum information security, cryptography, steganography, steganalysis, and watermarking**, alongside hybrid quantum–classical learning.
+<div align="center">
 
-I bring more than **15 years of combined experience in university teaching, academic research, and technical projects**. My background in machine learning, digital signal processing, time-series analysis, optimization, and computational modeling supports my quantum research.
+### [**Enter the English laboratory**](https://javad-chaharlang.github.io/quantum-signal-lab/) &nbsp; | &nbsp; [**ورود به آزمایشگاه فارسی**](https://javad-chaharlang.github.io/quantum-signal-lab/fa/)
 
-I am expanding my research toward **AI for Quantum**, while developing practical experience in **Agentic AI engineering** through personal software projects. My goal is to build and evaluate agentic systems for diverse scientific and operational applications.
+[Source repository](https://github.com/javad-chaharlang/quantum-signal-lab) · [Scientific releases](https://github.com/javad-chaharlang/quantum-signal-lab/releases) · [Research roadmap](https://github.com/javad-chaharlang/quantum-signal-lab/blob/main/ROADMAP.md)
+
+[![Scientific release v0.6.0](https://img.shields.io/badge/scientific_release-v0.6.0-087e83?style=flat-square)](https://github.com/javad-chaharlang/quantum-signal-lab/releases/tag/v0.6.0)
+[![Scientific CI](https://github.com/javad-chaharlang/quantum-signal-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/javad-chaharlang/quantum-signal-lab/actions/workflows/ci.yml)
+[![Bilingual site](https://github.com/javad-chaharlang/quantum-signal-lab/actions/workflows/learning-pages.yml/badge.svg)](https://github.com/javad-chaharlang/quantum-signal-lab/actions/workflows/learning-pages.yml)
+
+</div>
+
+An open bilingual, university-level learning and research platform connecting **mathematical models, executable Python and Qiskit notebooks, real circuit diagrams, simulated measurements and signal reconstruction**. The Persian edition provides right-to-left typography with Vazirmatn.
+
+| Learning track | Representations and methods | English | فارسی |
+|---|---|---|---|
+| Quantum foundations | States, gates, address coverage | [Learn](https://javad-chaharlang.github.io/quantum-signal-lab/start/fundamentals/) | [مبانی](https://javad-chaharlang.github.io/quantum-signal-lab/fa/start/fundamentals/) |
+| Quantum audio | QRDA, FRQA, QRDS, QRMA-inspired | [Explore](https://javad-chaharlang.github.io/quantum-signal-lab/audio/qrda/) | [صوت](https://javad-chaharlang.github.io/quantum-signal-lab/fa/audio/qrda/) |
+| Quantum imaging | FRQI, NEQR | [Explore](https://javad-chaharlang.github.io/quantum-signal-lab/image/frqi/) | [تصویر](https://javad-chaharlang.github.io/quantum-signal-lab/fa/image/frqi/) |
+| Coherent processing | Addressed reversible operations | [Explore](https://javad-chaharlang.github.io/quantum-signal-lab/processing/operations/) | [پردازش](https://javad-chaharlang.github.io/quantum-signal-lab/fa/processing/operations/) |
+| Research laboratory | Fidelity, reconstruction, resources and noise | [Benchmarks](https://javad-chaharlang.github.io/quantum-signal-lab/research/benchmarks/) | [ارزیابی](https://javad-chaharlang.github.io/quantum-signal-lab/fa/research/benchmarks/) |
+
+**Evidence:** v0.6.0 scientific software, six executed teaching notebooks and 291 passing regression tests (90% coverage, Python 3.12 CI run for the expanded curriculum). Results are simulator-based; the QRMA-inspired method is an independent baseline, not a complete primary-paper reproduction. No hardware advantage or security guarantee is claimed.
+
+## About me
+
+I am an independent researcher with a PhD in Computer Engineering and more than 15 years of combined experience in university teaching, academic research and technical projects. My work connects quantum algorithms, signal representation, machine learning and secure information processing, with particular interests in audio, multimedia and medical imaging. I develop reproducible research software and am expanding my work at the intersection of quantum computing and AI.
 
 ## Research and Development Focus
 
-| Area | Focus |
+| Research direction | Scope |
 |---|---|
-| **Quantum Computing & QML** | Quantum feature representations, kernels, variational circuits, and hybrid quantum–classical learning |
-| **Quantum Signal Processing** | Quantum representations of classical signals, circuit preparation, reconstruction, and transform-based audio and multimedia processing |
-| **Information Security & Cryptography** | Secure signal processing, quantum audio steganography and steganalysis, watermarking, and robustness analysis |
-| **AI for Quantum** | An expanding research direction in learning-based configuration selection, circuit optimization, and experimental decision support |
-| **Quantum for AI** | Exploring quantum and hybrid quantum–classical algorithms for feature learning, classification, optimization, and AI model efficiency, with rigorous classical baselines |
-| **Agentic AI Development** | Tool integration, structured workflows, persistent state, human oversight, and evaluation across different applications |
+| **Quantum Computing & QML** | Quantum algorithms, feature maps, kernels, variational circuits and hybrid quantum–classical learning. |
+| **Quantum Signal Processing** | Classical-to-quantum signal encoding, coherent operations, reconstruction, resource analysis and transform-based processing. |
+| **Quantum Information Security & Cryptography** | Quantum multimedia security, steganography, steganalysis, watermarking and robustness. |
+| **Quantum for AI** | Quantum-enhanced learning, quantum feature spaces, hybrid neural architectures and quantum-assisted optimization for AI tasks; evaluate against matched classical baselines. |
+| **AI for Quantum** | Learning-based circuit and representation selection, noise/resource prediction, circuit optimization and experiment design; developing research direction. |
+| **Agentic AI Development** | Tool integration, persistent workflows, approval gates, auditability and reliable evaluation across scientific and operational applications. |
 
-## Featured Projects
-
-### [Quantum Signal Lab](https://github.com/javad-chaharlang/quantum-signal-lab)
-
-An **open bilingual educational and research platform** for quantum signal representation and processing with Qiskit.
-
-[**English learning website**](https://javad-chaharlang.github.io/quantum-signal-lab/) · [**آزمایشگاه آموزشی فارسی**](https://javad-chaharlang.github.io/quantum-signal-lab/fa/)
-
-The laboratory provides six validated representation baselines: **QRDA, FRQA, QRDS, QRMA-inspired, FRQI and NEQR**, connecting mathematical models, runnable Python examples, real quantum circuits, simulator measurements, signal reconstruction, and reproducible research.
-
-- Bilingual tutorials, worked examples and shared executable notebooks.
-- Independent state validation, measured reconstruction error and circuit-resource evidence.
-- Address-controlled reversible signal operations and representation-suitability analysis.
-
-The research roadmap extends toward quantum information hiding, watermarking, ML/QML-based steganalysis, and AI-assisted quantum circuit optimization. These downstream stages are planned, not completed security or hardware demonstrations.
-
-[Repository](https://github.com/javad-chaharlang/quantum-signal-lab) · [Research roadmap](https://github.com/javad-chaharlang/quantum-signal-lab/blob/main/ROADMAP.md) · [Scientific releases](https://github.com/javad-chaharlang/quantum-signal-lab/releases)
-
-### [Scholarly Manuscript Revision Agent](https://github.com/javad-chaharlang/scholarly-manuscript-revision-agent)
-
-An **active personal development project** for structured manuscript revision and responses to editors and reviewers.
-
-The project combines a local **Streamlit interface**, deterministic workflow stages, and optional **Codex CLI semantic tasks**.
-
-Development focuses on:
-
-- Reviewer-comment extraction and structured revision planning.
-- Comment-to-revision traceability.
-- Persistent project state and audit records.
-- Tool integration and structured output validation.
-- Explicit human approval for semantic processing and workflow transitions.
-- Document preparation and quality-assurance workflows.
-
-This project provides practical experience in designing agentic workflows. I am developing these skills for **broader applications in document processing, data analysis, and operational automation**.
-
-**Status:** under active development. Reliability and suitability for a particular use case require evaluation on representative tasks.
-
-**Data handling:** a local interface does not imply entirely local processing. Optional semantic tasks transmit the approved context for processing. Private manuscripts, credentials, and project workspaces must remain outside the public repository.
-
-[Explore the repository](https://github.com/javad-chaharlang/scholarly-manuscript-revision-agent)
-
-## Directions I Am Developing
-
-### AI for Quantum
-
-I am interested in using classical AI and machine learning to improve quantum research workflows, including:
-
-- Selecting signal representations and circuit configurations under resource constraints.
-- Predicting reconstruction quality and noise sensitivity.
-- Comparing configuration-selection methods under equal evaluation budgets.
-- Supporting experiment selection and analysis.
-
-These are developing research directions. New results will be presented with appropriate baselines, independent evaluation, and explicit resource accounting.
-
-### Agentic AI Engineering
-
-I am building experience in:
-
-- Connecting language models to tools through explicit input/output contracts.
-- Managing workflow state, execution history, and recovery from failures.
-- Designing human review and approval mechanisms.
-- Evaluating task completion, output quality, latency, cost, and human correction effort.
-- Reusing workflow components across different application domains.
-
-Research tooling is one application of this work; my broader interest is in **reliable, adaptable agentic systems**.
+Quantum for AI studies what quantum methods can contribute to AI; AI for Quantum studies how classical AI can improve quantum systems and workflows. Both require controlled experiments and explicit cost accounting.
 
 ## Selected Peer-Reviewed Publications
 
-1. Salehi, S. A., Asghari, S. A., Naderi, H., Savaria, Y., & **Chaharlang, J.** (2026).  
+1. Aram Salehi, S., Amir Asghari, S., Naderi, H., Savaria, Y., & **Chaharlang, J.** (2026).  
    [EAINIDS: a leakage-safe hybrid network intrusion detection framework with generative oversampling, latent representation learning, and computational evaluation](https://doi.org/10.1007/s11227-026-08887-7).  
    *The Journal of Supercomputing, 82*(16), 823.
 
-2. Salehi, S. A., Naderi, H., Asghari, S. A., **Chaharlang, J.**, & Savaria, Y. (2026).  
-   [Hybrid Quantum–Classical Architectures in Medical Imaging: A Taxonomy-Based Survey of COVID-19 Models](https://doi.org/10.3390/quantum8020054).  
-   *Quantum Reports, 8*(2), 54.
+2. Salehi, S. A., Naderi, H., Asghari, S. A., **Chaharlang, J.**, & Savaria, Y. (2026).
 
-3. **Chaharlang, J.**, Mosleh, M., & Rasouli-Heikalabad, S. (2024).  
-   [Quantum Reversible Audio Steganalysis Using Quantum Schmidt Decomposition and Quantum Support Vector Machine](https://doi.org/10.1016/j.jisa.2024.103755).  
-   *Journal of Information Security and Applications, 82*, 103755.
+3. **Chaharlang, J.**, Mosleh, M., & Rasouli-Heikalabad, S. (2024).
 
-4. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).  
-   [A Novel Quantum Audio Steganography–Steganalysis Approach Using LSFQ-Based Embedding and QKNN-Based Classifier](https://doi.org/10.1007/s00034-020-01345-6).  
-   *Circuits, Systems, and Signal Processing, 39*(8), 3925–3957.
+4. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).
 
-5. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).  
-   [A Novel Quantum Steganography–Steganalysis System for Audio Signals](https://doi.org/10.1007/s11042-020-08694-z).  
-   *Multimedia Tools and Applications, 79*(25), 17551–17577.
+5. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).
 
-[View my full publication record on Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en)
+[Full publication record — Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-9558-8414)
 
-## Methods and Tools
+## Featured research software
 
-| Area | Methods and Tools |
+### [Scholarly Manuscript Revision Agent](https://github.com/javad-chaharlang/scholarly-manuscript-revision-agent)
+
+An actively developed research workflow for reviewer-comment extraction, traceable revision planning, manuscript quality assurance and response preparation. The local Streamlit interface integrates deterministic stages, persistent audit records and approval-gated Codex CLI tasks. Evaluation on representative tasks is necessary; confidential manuscripts and credentials must remain outside the public repository.
+
+## Supporting AI and computational projects
+
+| Project | Domain |
 |---|---|
-| **Quantum Computing** | Qiskit, Qiskit Aer, PennyLane, circuit simulation, transpilation, and resource analysis |
-| **Quantum Machine Learning** | Quantum kernels, feature maps, QSVM, QKNN, variational circuits, QNNs, QCNNs, and hybrid models |
-| **Signal Processing & Security** | Quantum audio representations, QFT, wavelet-based methods, feature extraction, steganography, steganalysis, and watermarking |
-| **Classical AI & Scientific Computing** | Python, PyTorch, TensorFlow, scikit-learn, NumPy, SciPy, pandas, and MATLAB |
-| **Agentic Application Development** | Streamlit, Codex CLI integration, structured workflows, persistent records, output validation, and human approval |
-| **Research Workflow** | Git/GitHub, Jupyter, LaTeX/Overleaf, experimental design, ablation studies, and reproducible reporting |
+| [Diesel-engine component fault diagnosis](https://github.com/javad-chaharlang/Diagnosis-and-classification-of-diesel-engine-component-defects-with-machine-learning) | Sensor-data classification |
+| [SDN intrusion detection](https://github.com/javad-chaharlang/Intrusion-Detection-System-Software-Defined-Networking) | Network security |
+| [Influential-node identification](https://github.com/javad-chaharlang/Influential-Nodes-Identification-in-Complex-Networks) | Complex networks |
+| [Community detection](https://github.com/javad-chaharlang/community-detection-in-social-networks) | Graph analysis |
+| [Metaheuristic/ANN MPPT](https://github.com/javad-chaharlang/Metaheuristic-ANN-algorithms-for-maximum-power-point-tracking-of-the-photovoltaic-system) | Renewable energy and optimization |
 
-## Research Practice
+## Methods and tools
 
-I aim to make my computational work inspectable and reproducible by:
+| Area | Methods and tools |
+|---|---|
+| Quantum computing | Qiskit, Aer, PennyLane, circuit simulation, transpilation, resource analysis |
+| Quantum machine learning | Quantum kernels, feature maps, QSVM, QKNN, VQC, QNN, QCNN, hybrid models |
+| Signal processing and security | Quantum audio and imaging, QFT, wavelets, feature extraction, information hiding and steganalysis |
+| Classical AI and scientific computing | Python, NumPy, SciPy, scikit-learn, PyTorch, TensorFlow, pandas, MATLAB |
+| Agentic systems | Streamlit, Codex CLI, structured workflows, validation, human approval |
+| Research engineering | Git, GitHub Actions, Jupyter, LaTeX, experimental design and reproducible reporting |
 
-- Connecting reported results to code, configurations, and recorded experiments.
-- Distinguishing reproduced methods from original contributions.
-- Separating simulator findings, calibration-derived noise models, and real-hardware results.
-- Reporting preparation, execution, measurement, and reconstruction costs where relevant.
-- Using appropriate classical baselines and documenting limitations.
-- Keeping development goals separate from demonstrated capabilities.
-- Protecting unpublished research and private project data.
+## Teaching and research practice
 
-## Supporting AI and Computational Projects
+My university teaching spans AI, data mining, deep learning, signal processing, programming, computer architecture and advanced computing. I emphasize reproducible experiments, appropriate baselines and practical implementation. In research, I distinguish independently reproduced methods from original contributions, simulator results from hardware validation, and development goals from demonstrated capabilities.
 
-My complementary projects reflect the classical foundations of my quantum and AI work:
+## Collaboration and research opportunities
 
-- [**Diesel-Engine Fault Diagnosis with Machine Learning**](https://github.com/javad-chaharlang/Diagnosis-and-classification-of-diesel-engine-component-defects-with-machine-learning)  
-  Machine learning for sensor-data analysis and component-fault classification.
+I welcome international collaborations and research opportunities in **quantum algorithms, quantum machine learning, quantum signal processing, Quantum for AI, AI for Quantum and secure quantum multimedia**. I am also interested in research software and governed agentic AI workflows.
 
-- [**Intrusion Detection in Software-Defined Networks**](https://github.com/javad-chaharlang/Intrusion-Detection-System-Software-Defined-Networking)  
-  Network-traffic analysis and attack classification.
+Research Scientist · Quantum Research Engineer · Research Fellow · Postdoctoral Researcher
 
-- [**Influential-Node Identification in Complex Networks**](https://github.com/javad-chaharlang/Influential-Nodes-Identification-in-Complex-Networks)  
-  Computational analysis of influential nodes in complex and social networks.
+[Connect on LinkedIn](https://www.linkedin.com/in/javad-chaharlang-phd-7b417555/) · [Explore publications](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en)
 
-- [**Community Detection in Social Networks**](https://github.com/javad-chaharlang/community-detection-in-social-networks)  
-  Graph-based analysis of community structure.
+---
 
-- [**Metaheuristic/ANN-Based MPPT for Photovoltaic Systems**](https://github.com/javad-chaharlang/Metaheuristic-ANN-algorithms-for-maximum-power-point-tracking-of-the-photovoltaic-system)  
-  Neural-network and optimization methods for maximum-power-point tracking.
-
-## Teaching and Academic Experience
-
-Alongside my research, I teach Computer Engineering, Artificial Intelligence, and Data Science.
-
-My teaching areas include:
-
-- Artificial Intelligence and Machine Learning.
-- Data Mining and Deep Learning.
-- Feature Selection and Extraction.
-- Digital Signal Processing.
-- Programming and Computer Architecture.
-- Cloud Computing and advanced computing topics.
-
-My teaching emphasizes **experimental design, model evaluation, practical implementation, and reproducible scientific computing**.
-
-## Collaboration and Opportunities
-
-I welcome international research collaborations and R&D opportunities involving:
-
-- Quantum computing and quantum machine learning.
-- Quantum signal representation and processing.
-- Quantum information security and cryptography.
-- AI-assisted quantum methods and experiments.
-- Applied AI and agentic workflow development.
-
-My target research roles include **Quantum Computing Research Scientist, Quantum Research Engineer, QML Researcher, Research Fellow, and suitable postdoctoral positions**.
-
-For applied and agentic AI collaborations, my current projects provide a starting point for discussing scope, technical fit, and evaluation requirements.
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/javad-chaharlang-phd-7b417555/)
-- [Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en)
-- [ORCID](https://orcid.org/0000-0001-9558-8414)
-- [ResearchGate](https://www.researchgate.net/profile/Javad-Chaharlang)
+<sub>Research graphics are conceptual illustrations, not experimental plots. Scientific evidence is available in the linked laboratory releases and notebooks.</sub>
