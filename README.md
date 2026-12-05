@@ -38,6 +38,7 @@ I am expanding my research toward **AI for Quantum**, while developing practical
 | **Quantum Signal Processing** | Quantum representations of classical signals, circuit preparation, reconstruction, and transform-based audio and multimedia processing |
 | **Information Security & Cryptography** | Secure signal processing, quantum audio steganography and steganalysis, watermarking, and robustness analysis |
 | **AI for Quantum** | An expanding research direction in learning-based configuration selection, circuit optimization, and experimental decision support |
+| **Quantum for AI** | Exploring quantum and hybrid quantum–classical algorithms for feature learning, classification, optimization, and AI model efficiency, with rigorous classical baselines |
 | **Agentic AI Development** | Tool integration, structured workflows, persistent state, human oversight, and evaluation across different applications |
 
 ## Featured Projects
