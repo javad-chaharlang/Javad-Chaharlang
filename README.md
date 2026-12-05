@@ -42,26 +42,21 @@ I am expanding my research toward **AI for Quantum**, while developing practical
 
 ## Featured Projects
 
-### [Quantum Signal Encoding Benchmarks](https://github.com/javad-chaharlang/quantum-signal-encoding-benchmarks)
+### [Quantum Signal Lab](https://github.com/javad-chaharlang/quantum-signal-lab)
 
-A **Qiskit-based research project** for implementing, validating, and benchmarking quantum representations of classical signals.
+An **open bilingual educational and research platform** for quantum signal representation and processing with Qiskit.
 
-The current work includes **QRDA, FRQA, and QRDS** quantum audio representations, with continuing development of additional representations and comparative experiments.
+[**English learning website**](https://javad-chaharlang.github.io/quantum-signal-lab/) · [**آزمایشگاه آموزشی فارسی**](https://javad-chaharlang.github.io/quantum-signal-lab/fa/)
 
-The project examines:
+The laboratory provides six validated representation baselines: **QRDA, FRQA, QRDS, QRMA-inspired, FRQI and NEQR**, connecting mathematical models, runnable Python examples, real quantum circuits, simulator measurements, signal reconstruction, and reproducible research.
 
-- State definitions and circuit-preparation procedures.
-- Exact-state validation and measurement-based reconstruction.
-- Representation semantics, precision, and signal-loading costs.
-- Circuit depth, gate counts, and transpilation overhead.
-- Measurement requirements and simulator-based noise sensitivity.
-- Reproducibility through documented configurations, scripts, and results.
+- Bilingual tutorials, worked examples and shared executable notebooks.
+- Independent state validation, measured reconstruction error and circuit-resource evidence.
+- Address-controlled reversible signal operations and representation-suitability analysis.
 
-These foundations support further research in **representation suitability, quantum machine learning, information hiding, steganalysis, and secure multimedia processing**.
+The research roadmap extends toward quantum information hiding, watermarking, ML/QML-based steganalysis, and AI-assisted quantum circuit optimization. These downstream stages are planned, not completed security or hardware demonstrations.
 
-**Methodological principle:** evaluate what an encoding preserves, how it is prepared and decoded, and what resources it requires before making claims about downstream usefulness.
-
-[Explore the repository](https://github.com/javad-chaharlang/quantum-signal-encoding-benchmarks) · [Read the research roadmap](https://github.com/javad-chaharlang/quantum-signal-encoding-benchmarks/blob/main/ROADMAP.md)
+[Repository](https://github.com/javad-chaharlang/quantum-signal-lab) · [Research roadmap](https://github.com/javad-chaharlang/quantum-signal-lab/blob/main/ROADMAP.md) · [Scientific releases](https://github.com/javad-chaharlang/quantum-signal-lab/releases)
 
 ### [Scholarly Manuscript Revision Agent](https://github.com/javad-chaharlang/scholarly-manuscript-revision-agent)
 
