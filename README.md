@@ -50,6 +50,37 @@
 
 The development evidence is documented in the [research roadmap](https://github.com/javad-chaharlang/quantum-signal-lab/blob/main/ROADMAP.md). These are small, controlled simulator-based studies, not new tagged scientific releases or completed research phases. The FRQI candidate requires further independent validation, larger evaluation and a targeted novelty review. QRMA-inspired is an independent baseline, not a complete primary-paper reproduction. No quantum advantage, device-performance superiority or security guarantee is claimed.
 
+## Featured research software — EJRIS
+
+### [EJRIS · Extensible Research Intelligence System](https://github.com/javad-chaharlang/EJRIS)
+
+<div align="center">
+<a href="https://github.com/javad-chaharlang/EJRIS"><img src="https://raw.githubusercontent.com/javad-chaharlang/EJRIS/3fab5c99a272c02dda76aefa3bb7d7a32f639ee0/docs/assets/ejris-studio-preview.webp" alt="EJRIS Scholarly Revision Studio — approved dashboard design concept" width="100%"></a>
+
+<sub>Approved Studio design concept with illustrative project metrics; not a screenshot of the running application.</sub>
+
+[![Status: Active Development](https://img.shields.io/badge/status-active_development-087e83?style=flat-square)](https://github.com/javad-chaharlang/EJRIS/pull/1)
+[![Version: v0.6 candidate](https://img.shields.io/badge/version-v0.6_candidate-4f46e5?style=flat-square)](https://github.com/javad-chaharlang/EJRIS)
+[![Local first](https://img.shields.io/badge/design-local_first-334155?style=flat-square)](https://github.com/javad-chaharlang/EJRIS)
+
+[Source repository](https://github.com/javad-chaharlang/EJRIS) · [Development progress](https://github.com/javad-chaharlang/EJRIS/pull/1) · [Architecture](https://github.com/javad-chaharlang/EJRIS/blob/main/docs/EJRIS_ARCHITECTURE_V1.md) · [Test results](https://github.com/javad-chaharlang/EJRIS/actions)
+
+</div>
+
+**Intelligent Research · Evidence-Grounded Decisions · Scientific Integrity**
+
+EJRIS is an extensible, local-first research intelligence framework that combines governed agentic AI, scientific evidence management, deterministic document processing and researcher-controlled decision workflows. Its first specialist application, **Scholarly Revision Studio**, supports peer-review manuscript revision, linking reviewer comments to proposed changes, evidence, author decisions, quality checks and response letters.
+
+| Research software focus | Scope |
+|---|---|
+| AI-assisted scholarly workflows | Comment interpretation, gap analysis and revision planning |
+| Manuscript revision and responses | Exact-text approval, versioned document changes and point-by-point reviewer responses |
+| Scientific quality and traceability | Local evidence and reference records, document integrity checks and auditable decisions |
+| Privacy and human governance | Local workspaces and explicit approval of external AI context |
+| Extensible research intelligence | Reusable skills, provider interfaces, domain packs and knowledge management are development goals |
+
+**Status — Active development and continuous refinement.** The v0.6 candidate is being expanded through iterative implementation, regression testing and UI/UX redesign. The latest fully passing checkpoint recorded 277 tests on each of Python 3.11 and 3.12 and three Chromium browser tests ([CI evidence](https://github.com/javad-chaharlang/EJRIS/actions/runs/47821314930)). Subsequent evidence-management changes are undergoing correction and validation. The final MVP, complete visual acceptance and representative end-to-end evaluation remain in progress; this is not a production release.
+
 ## About me
 
 I am an independent researcher with a PhD in Computer Engineering and more than 15 years of combined experience in university teaching, academic research and technical projects. My work focuses on quantum algorithms, quantum signal processing, quantum machine learning and secure information processing, particularly audio, multimedia and medical imaging. Through Quantum Signal Lab, I develop open and reproducible research software that connects theory, circuit implementation, statistical evaluation and classical–quantum comparisons.
@@ -90,12 +121,6 @@ Quantum for AI studies what quantum methods can contribute to AI; AI for Quantum
    *Multimedia Tools and Applications, 79*(25), 17551–17577.
 
 [Full publication record — Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-9558-8414)
-
-## Featured research software
-
-### [Scholarly Manuscript Revision Agent](https://github.com/javad-chaharlang/scholarly-manuscript-revision-agent)
-
-An actively developed research workflow for reviewer-comment extraction, traceable revision planning, manuscript quality assurance and response preparation. The local Streamlit interface integrates deterministic stages, persistent audit records and approval-gated Codex CLI tasks. Evaluation on representative tasks is necessary; confidential manuscripts and credentials must remain outside the public repository.
 
 ## Supporting AI and computational projects
 
