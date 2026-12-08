@@ -1,160 +1,45 @@
-<div align="center">
+# Javad Chaharlang, PhD
 
-<img src="assets/research-identity.svg" alt="Javad Chaharlang, PhD — Quantum Computing, Quantum Machine Learning, Quantum Signal Processing and Information Security" width="100%">
+**Quantum Computing Researcher · Research Software Developer**
 
-[**LinkedIn**](https://www.linkedin.com/in/javad-chaharlang-phd-7b417555/) · [**Google Scholar**](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en) · [**ORCID**](https://orcid.org/0000-0001-9558-8414) · [**ResearchGate**](https://www.researchgate.net/profile/Javad-Chaharlang)
+I am an independent researcher working on quantum signal processing, quantum machine learning, and multimedia security. I study how quantum circuits encode, process, and reconstruct audio and images, with an emphasis on reproducible experiments and the trade-offs between circuit resources and reconstruction quality. I hold a PhD in Computer Engineering and have more than 15 years of combined experience in university teaching, academic research, and technical projects.
 
-</div>
+[Quantum Signal Lab](https://javad-chaharlang.github.io/quantum-signal-lab/) · [Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-9558-8414) · [LinkedIn](https://www.linkedin.com/in/javad-chaharlang-ph-d-7b417555/)
 
-## Flagship project — Quantum Signal Lab
+## Featured projects
 
-<a href="https://javad-chaharlang.github.io/quantum-signal-lab/"><img src="assets/quantum-signal-lab.svg" alt="Quantum Signal Lab — bilingual education, interactive experiments, reproducible benchmarks and emerging research" width="100%"></a>
+### Quantum Signal Lab
 
-<div align="center">
+An open English–Persian platform for learning quantum computing and running reproducible quantum signal experiments. Its 20-chapter foundations curriculum covers quantum states, circuits, measurement, algorithms, noise, and resource analysis. Hands-on lessons include Qiskit code and the corresponding outputs. Interactive browser experiments let readers vary parameters and explore the results.
 
-### [**English laboratory**](https://javad-chaharlang.github.io/quantum-signal-lab/) &nbsp; | &nbsp; [**آزمایشگاه فارسی**](https://javad-chaharlang.github.io/quantum-signal-lab/fa/)
+The research track benchmarks quantum audio and image representations, from state preparation and transpilation to sampling and reconstruction. The Benchmark Center documents Qiskit Aer simulation protocols and results, including sampling coverage and reconstruction error. The v0.6.0 scientific release provides installable software and validation artifacts. [Scientific release](https://github.com/javad-chaharlang/quantum-signal-lab/releases/tag/v0.6.0)
 
-[Interactive laboratory](https://javad-chaharlang.github.io/quantum-signal-lab/interactive/) · [Quantum Benchmark Center](https://javad-chaharlang.github.io/quantum-signal-lab/research/center/) · [Source repository](https://github.com/javad-chaharlang/quantum-signal-lab) · [Research roadmap](https://github.com/javad-chaharlang/quantum-signal-lab/blob/main/ROADMAP.md)
+[20-chapter curriculum](https://javad-chaharlang.github.io/quantum-signal-lab/fundamentals/) · [آزمایشگاه فارسی](https://javad-chaharlang.github.io/quantum-signal-lab/fa/) · [Hands-on measurement chapter](https://javad-chaharlang.github.io/quantum-signal-lab/fundamentals/09/) · [Benchmark Center](https://javad-chaharlang.github.io/quantum-signal-lab/research/center/) · [Source code](https://github.com/javad-chaharlang/quantum-signal-lab)
 
-[![Scientific release v0.6.0](https://img.shields.io/badge/scientific_release-v0.6.0-087e83?style=flat-square)](https://github.com/javad-chaharlang/quantum-signal-lab/releases/tag/v0.6.0)
-[![Scientific CI](https://github.com/javad-chaharlang/quantum-signal-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/javad-chaharlang/quantum-signal-lab/actions/workflows/ci.yml)
-[![Bilingual site](https://github.com/javad-chaharlang/quantum-signal-lab/actions/workflows/learning-pages.yml/badge.svg)](https://github.com/javad-chaharlang/quantum-signal-lab/actions/workflows/learning-pages.yml)
+### EJRIS · Extensible Research Intelligence System
 
-</div>
+A local-first research software framework for scholarly workflows. Its first application, **Scholarly Revision Studio**, connects each reviewer comment to supporting evidence, proposed edits, and a point-by-point response. Researchers approve edits before the Studio applies them to a versioned Word manuscript. The Studio records approval decisions for quality checks. External AI processing is optional and requires explicit approval of the material shared.
 
-**From classical signals to quantum intelligence.** An open, bilingual university-level platform connecting mathematical models, executable Python and Qiskit notebooks, real circuit diagrams, simulated measurements, signal reconstruction and controlled research experiments. I develop the lab as a bridge from foundational quantum representations to quantum information processing, security and machine learning.
+**Active development.** The v0.6 candidate is tracked in the development pull request.
 
-### Learn · Implement · Experiment
+[Source code](https://github.com/javad-chaharlang/EJRIS) · [Architecture](https://github.com/javad-chaharlang/EJRIS/blob/main/docs/EJRIS_ARCHITECTURE_V1.md) · [v0.6 development](https://github.com/javad-chaharlang/EJRIS/pull/1)
 
-| Learning track | Scope | English | فارسی |
-|---|---|---|---|
-| Quantum foundations | States, gates, address coverage | [Learn](https://javad-chaharlang.github.io/quantum-signal-lab/start/fundamentals/) | [مبانی](https://javad-chaharlang.github.io/quantum-signal-lab/fa/start/fundamentals/) |
-| Quantum audio | QRDA, FRQA, QRDS, QRMA-inspired | [Explore](https://javad-chaharlang.github.io/quantum-signal-lab/audio/qrda/) | [صوت](https://javad-chaharlang.github.io/quantum-signal-lab/fa/audio/qrda/) |
-| Quantum imaging | FRQI, NEQR | [Explore](https://javad-chaharlang.github.io/quantum-signal-lab/image/frqi/) | [تصویر](https://javad-chaharlang.github.io/quantum-signal-lab/fa/image/frqi/) |
-| Coherent processing | Addressed reversible operations | [Explore](https://javad-chaharlang.github.io/quantum-signal-lab/processing/operations/) | [پردازش](https://javad-chaharlang.github.io/quantum-signal-lab/fa/processing/operations/) |
-| Interactive laboratory | Six analytic ideal-model browser demonstrations | [Experiment](https://javad-chaharlang.github.io/quantum-signal-lab/interactive/) | [آزمایش تعاملی](https://javad-chaharlang.github.io/quantum-signal-lab/fa/interactive/) |
-| Benchmark Center | Measured Aer workshop reports, coverage and reconstruction | [Compare](https://javad-chaharlang.github.io/quantum-signal-lab/research/center/) | [مرکز ارزیابی](https://javad-chaharlang.github.io/quantum-signal-lab/fa/research/center/) |
+## Roadmap
 
-**Published scientific foundation:** v0.6.0, six executed teaching notebooks, two additional workshop notebooks, and a recorded Python 3.12 foundation CI result of 291 passing regression tests (90% coverage). The interactive browser lab uses analytic ideal models; actual Aer workshop runs are reported separately.
+| Workstream | Next milestone |
+| --- | --- |
+| **Quantum Signal Lab · Education** | Extend the hands-on edition across the published bilingual curriculum, with executed examples, parameter controls, and plots that help readers interpret experimental results. [Curriculum](https://javad-chaharlang.github.io/quantum-signal-lab/fundamentals/) |
+| **Quantum Signal Lab · Research** | Independently validate the proposed confidence-certified readout for FRQI image reconstruction, then assess reconstruction accuracy and measurement cost in a larger, pre-specified evaluation. [Research roadmap](https://github.com/javad-chaharlang/quantum-signal-lab/blob/main/ROADMAP.md) |
+| **EJRIS · Scholarly Revision Studio** | Validate the full workflow on representative synthetic manuscripts, from reviewer-comment intake and author approval through Word export, response verification, and visual inspection. [Development status](https://github.com/javad-chaharlang/EJRIS/blob/ejris/stabilization-v0.6/docs/EJRIS_EXECUTION_STATUS.md) |
 
-### Research in development — beyond the published release
+## Selected peer-reviewed publications
 
-| Research direction | Current development evidence |
-|---|---|
-| Experimental benchmarking | 36 Aer workshop runs across audio and image protocols |
-| Advanced quantum signal processing | Bounded QFT and Haar amplitude-state baselines with independent reference and inverse checks |
-| Quantum information hiding | Reference-assisted QRDS/NEQR embedding and watermark decision; 72-run Aer pilot |
-| Quantum for AI | Fixed classical and ideal quantum kernel steganalysis pilot on 32 grouped synthetic NEQR cover/stego pairs |
-| AI for Quantum | Grouped held-out FRQI measurement-budget selection pilot, using 288 ideal Aer runs |
-| Emerging research | [Confidence-certified FRQI reconstruction](https://github.com/javad-chaharlang/quantum-signal-lab/blob/main/docs/research/frqi_certified_readout.md) — a candidate statistical readout protocol with a predeclared evaluation plan |
+- [Quantum Reversible Audio Steganalysis Using Quantum Schmidt Decomposition and Quantum Support Vector Machine](https://doi.org/10.1016/j.jisa.2024.103755) — *Journal of Information Security and Applications*, 2024.
+- [Hybrid Quantum–Classical Architectures in Medical Imaging: A Taxonomy-Based Survey of COVID-19 Models](https://doi.org/10.3390/quantum8020054) — *Quantum Reports*, 2026.
+- [A Novel Quantum Audio Steganography–Steganalysis Approach Using LSFQ-Based Embedding and QKNN-Based Classifier](https://doi.org/10.1007/s00034-020-01345-6) — *Circuits, Systems, and Signal Processing*, 2020.
 
-The development evidence is documented in the [research roadmap](https://github.com/javad-chaharlang/quantum-signal-lab/blob/main/ROADMAP.md). These are small, controlled simulator-based studies, not new tagged scientific releases or completed research phases. The FRQI candidate requires further independent validation, larger evaluation and a targeted novelty review. QRMA-inspired is an independent baseline, not a complete primary-paper reproduction. No quantum advantage, device-performance superiority or security guarantee is claimed.
+## Teaching and collaboration
 
-## Featured research software — EJRIS
+I teach university courses in AI, programming, and computer architecture. My teaching emphasizes executable examples, reproducible experiments, and the interpretation of results.
 
-### [EJRIS · Extensible Research Intelligence System](https://github.com/javad-chaharlang/EJRIS)
-
-<div align="center">
-<a href="https://github.com/javad-chaharlang/EJRIS"><img src="https://raw.githubusercontent.com/javad-chaharlang/EJRIS/3fab5c99a272c02dda76aefa3bb7d7a32f639ee0/docs/assets/ejris-studio-preview.webp" alt="EJRIS Scholarly Revision Studio — approved dashboard design concept" width="100%"></a>
-
-<sub>Approved Studio design concept with illustrative project metrics; not a screenshot of the running application.</sub>
-
-[![Status: Active Development](https://img.shields.io/badge/status-active_development-087e83?style=flat-square)](https://github.com/javad-chaharlang/EJRIS/pull/1)
-[![Version: v0.6 candidate](https://img.shields.io/badge/version-v0.6_candidate-4f46e5?style=flat-square)](https://github.com/javad-chaharlang/EJRIS)
-[![Local first](https://img.shields.io/badge/design-local_first-334155?style=flat-square)](https://github.com/javad-chaharlang/EJRIS)
-
-[Source repository](https://github.com/javad-chaharlang/EJRIS) · [Development progress](https://github.com/javad-chaharlang/EJRIS/pull/1) · [Architecture](https://github.com/javad-chaharlang/EJRIS/blob/main/docs/EJRIS_ARCHITECTURE_V1.md) · [Test results](https://github.com/javad-chaharlang/EJRIS/actions)
-
-</div>
-
-**Intelligent Research · Evidence-Grounded Decisions · Scientific Integrity**
-
-EJRIS is an extensible, local-first research intelligence framework that combines governed agentic AI, scientific evidence management, deterministic document processing and researcher-controlled decision workflows. Its first specialist application, **Scholarly Revision Studio**, supports peer-review manuscript revision, linking reviewer comments to proposed changes, evidence, author decisions, quality checks and response letters.
-
-| Research software focus | Scope |
-|---|---|
-| AI-assisted scholarly workflows | Comment interpretation, gap analysis and revision planning |
-| Manuscript revision and responses | Exact-text approval, versioned document changes and point-by-point reviewer responses |
-| Scientific quality and traceability | Local evidence and reference records, document integrity checks and auditable decisions |
-| Privacy and human governance | Local workspaces and explicit approval of external AI context |
-| Extensible research intelligence | Reusable skills, provider interfaces, domain packs and knowledge management are development goals |
-
-**Status — Active development and continuous refinement.** The v0.6 candidate is being expanded through iterative implementation, regression testing and UI/UX redesign. The latest fully passing checkpoint recorded 277 tests on each of Python 3.11 and 3.12 and three Chromium browser tests ([CI evidence](https://github.com/javad-chaharlang/EJRIS/actions/runs/47821314930)). Subsequent evidence-management changes are undergoing correction and validation. The final MVP, complete visual acceptance and representative end-to-end evaluation remain in progress; this is not a production release.
-
-## About me
-
-I am an independent researcher with a PhD in Computer Engineering and more than 15 years of combined experience in university teaching, academic research and technical projects. My work focuses on quantum algorithms, quantum signal processing, quantum machine learning and secure information processing, particularly audio, multimedia and medical imaging. Through Quantum Signal Lab, I develop open and reproducible research software that connects theory, circuit implementation, statistical evaluation and classical–quantum comparisons.
-
-## Research and Development Focus
-
-| Research direction | Scope |
-|---|---|
-| **Quantum Computing & QML** | Quantum algorithms, feature maps, kernels, variational circuits and hybrid quantum–classical learning. |
-| **Quantum Signal Processing** | Audio and image encoding, coherent and transform-based operations, measurement-aware reconstruction and resource analysis. |
-| **Quantum Information Security & Cryptography** | Quantum multimedia security, steganography, steganalysis, watermarking and robustness; controlled information-hiding pilots. |
-| **Quantum for AI** | Quantum feature spaces, hybrid learning and quantum-assisted optimization; matched classical comparisons and initial quantum-kernel experiments. |
-| **AI for Quantum** | Learning-based circuit and representation selection, measurement-budget selection, noise/resource prediction and experiment design; initial FRQI budget-selection pilot. |
-| **Agentic AI Development** | Tool integration, persistent workflows, approval gates, auditability and reliable evaluation across scientific and operational applications. |
-
-Quantum for AI studies what quantum methods can contribute to AI; AI for Quantum studies how classical AI can improve quantum systems and workflows. Both require controlled experiments and explicit cost accounting.
-
-## Selected Peer-Reviewed Publications
-
-1. Aram Salehi, S., Amir Asghari, S., Naderi, H., Savaria, Y., & **Chaharlang, J.** (2026).  
-   [EAINIDS: a leakage-safe hybrid network intrusion detection framework with generative oversampling, latent representation learning, and computational evaluation](https://doi.org/10.1007/s11227-026-08887-7).  
-   *The Journal of Supercomputing, 82*(16), 823.
-
-2. Salehi, S. A., Naderi, H., Asghari, S. A., **Chaharlang, J.**, & Savaria, Y. (2026).  
-   [Hybrid Quantum–Classical Architectures in Medical Imaging: A Taxonomy-Based Survey of COVID-19 Models](https://doi.org/10.3390/quantum8020054).  
-   *Quantum Reports, 8*(2), 54.
-
-3. **Chaharlang, J.**, Mosleh, M., & Rasouli-Heikalabad, S. (2024).  
-   [Quantum Reversible Audio Steganalysis Using Quantum Schmidt Decomposition and Quantum Support Vector Machine](https://doi.org/10.1016/j.jisa.2024.103755).  
-   *Journal of Information Security and Applications, 82*, 103755.
-
-4. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).  
-   [A Novel Quantum Audio Steganography–Steganalysis Approach Using LSFQ-Based Embedding and QKNN-Based Classifier](https://doi.org/10.1007/s00034-020-01345-6).  
-   *Circuits, Systems, and Signal Processing, 39*(8), 3925–3957.
-
-5. **Chaharlang, J.**, Mosleh, M., & Heikalabad, S. R. (2020).  
-   [A Novel Quantum Steganography–Steganalysis System for Audio Signals](https://doi.org/10.1007/s11042-020-08694-z).  
-   *Multimedia Tools and Applications, 79*(25), 17551–17577.
-
-[Full publication record — Google Scholar](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-9558-8414)
-
-## Supporting AI and computational projects
-
-| Project | Domain |
-|---|---|
-| [Diesel-engine component fault diagnosis](https://github.com/javad-chaharlang/Diagnosis-and-classification-of-diesel-engine-component-defects-with-machine-learning) | Sensor-data classification |
-| [SDN intrusion detection](https://github.com/javad-chaharlang/Intrusion-Detection-System-Software-Defined-Networking) | Network security |
-| [Influential-node identification](https://github.com/javad-chaharlang/Influential-Nodes-Identification-in-Complex-Networks) | Complex networks |
-| [Community detection](https://github.com/javad-chaharlang/community-detection-in-social-networks) | Graph analysis |
-| [Metaheuristic/ANN MPPT](https://github.com/javad-chaharlang/Metaheuristic-ANN-algorithms-for-maximum-power-point-tracking-of-the-photovoltaic-system) | Renewable energy and optimization |
-
-## Methods and tools
-
-| Area | Methods and tools |
-|---|---|
-| Quantum computing | Qiskit, Aer, PennyLane, circuit simulation, transpilation, resource analysis |
-| Quantum machine learning | Quantum kernels, feature maps, QSVM, QKNN, VQC, QNN, QCNN, hybrid models |
-| Signal processing and security | Quantum audio and imaging, QFT, wavelets, feature extraction, information hiding and steganalysis |
-| Classical AI and scientific computing | Python, NumPy, SciPy, scikit-learn, PyTorch, TensorFlow, pandas, MATLAB |
-| Agentic systems | Streamlit, Codex CLI, structured workflows, validation, human approval |
-| Research engineering | Git, GitHub Actions, Jupyter, LaTeX, experimental design and reproducible reporting |
-
-## Teaching and research practice
-
-My university teaching spans AI, data mining, deep learning, signal processing, programming, computer architecture and advanced computing. I emphasize reproducible experiments, appropriate baselines and practical implementation. In research, I distinguish independently reproduced methods from original contributions, simulator results from hardware validation, and development goals from demonstrated capabilities.
-
-## Collaboration and research opportunities
-
-I welcome international collaborations and research opportunities in **quantum algorithms, quantum machine learning, quantum signal processing, Quantum for AI, AI for Quantum and secure quantum multimedia**. I am also interested in research software and governed agentic AI workflows.
-
-Research Scientist · Quantum Research Engineer · Research Fellow · Postdoctoral Researcher
-
-[Connect on LinkedIn](https://www.linkedin.com/in/javad-chaharlang-phd-7b417555/) · [Explore publications](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en)
-
----
-
-<sub>Research graphics are conceptual illustrations, not experimental plots. Scientific evidence is available in the linked laboratory releases and notebooks.</sub>
+I welcome research collaborations in quantum algorithms, quantum signal processing, quantum machine learning, secure multimedia, and research software. [Connect on LinkedIn](https://www.linkedin.com/in/javad-chaharlang-ph-d-7b417555/)
