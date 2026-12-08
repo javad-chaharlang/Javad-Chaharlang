@@ -67,9 +67,6 @@ The roadmap documents these controlled simulator studies, including the assumpti
 EJRIS is an extensible, local-first research intelligence framework that combines governed agentic AI, scientific evidence management, deterministic document processing and researcher-controlled decision workflows. Its first specialist application, **Scholarly Revision Studio**, supports peer-review manuscript revision, linking reviewer comments to proposed changes, evidence, author decisions, quality checks and response letters.
 
 <div align="center">
-<a href="https://github.com/javad-chaharlang/EJRIS"><img src="https://raw.githubusercontent.com/javad-chaharlang/EJRIS/3fab5c99a272c02dda76aefa3bb7d7a32f639ee0/docs/assets/ejris-studio-preview.webp" alt="EJRIS Scholarly Revision Studio dashboard design concept showing the manuscript revision workflow" width="600"></a>
-
-<sub>Scholarly Revision Studio design concept using illustrative project data.</sub>
 
 [![Status: Active Development](https://img.shields.io/badge/status-active_development-087e83?style=flat-square)](https://github.com/javad-chaharlang/EJRIS/pull/1)
 [![Local first](https://img.shields.io/badge/design-local_first-334155?style=flat-square)](https://github.com/javad-chaharlang/EJRIS)
