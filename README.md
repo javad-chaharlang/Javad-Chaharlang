@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/research-identity.svg" alt="Javad Chaharlang, PhD — Quantum Computing, Quantum Machine Learning, Quantum Signal Processing and Information Security" width="100%">
+<img src="assets/research-identity.webp" alt="Javad Chaharlang, PhD — Quantum Computing &amp; AI Researcher. Quantum Machine Learning, Quantum Signal Processing and Information Security." width="100%">
 
 [**LinkedIn**](https://www.linkedin.com/in/javad-chaharlang-ph-d-7b417555/) · [**Google Scholar**](https://scholar.google.com/citations?user=dWVhDjMAAAAJ&hl=en) · [**ORCID**](https://orcid.org/0000-0001-9558-8414) · [**ResearchGate**](https://www.researchgate.net/profile/Javad-Chaharlang)
 
@@ -10,11 +10,15 @@
 
 ## About me
 
-I am an independent researcher with a PhD in Computer Engineering and more than 15 years of combined experience in university teaching, academic research and technical projects. My work focuses on quantum algorithms, quantum signal processing, quantum machine learning and secure information processing, particularly audio, multimedia and medical imaging. Through Quantum Signal Lab, I develop open and reproducible research software that connects theory, circuit implementation, statistical evaluation and classical–quantum comparisons.
+I am a researcher working at the intersection of quantum computing and artificial intelligence, with expertise in quantum machine learning, quantum signal processing, and information security. My work focuses on how quantum and hybrid quantum–classical systems can represent, process, and protect audio and images.
+
+In **AI for Quantum**, I explore how machine learning can guide decisions about quantum experiments, such as selecting a measurement budget. In **Quantum for AI**, I evaluate quantum data representations and kernels on learning tasks, using classical methods as benchmarks.
+
+I hold a PhD in Computer Engineering and have more than 15 years of combined experience in university teaching, academic research, and technical projects. I develop **Quantum Signal Lab** for reproducible quantum research and hands-on education, and **EJRIS** for AI-assisted scholarly workflows that link proposed revisions to evidence and researcher approval.
 
 ## Flagship project — Quantum Signal Lab
 
-<a href="https://javad-chaharlang.github.io/quantum-signal-lab/"><img src="assets/quantum-signal-lab.svg" alt="Quantum Signal Lab — bilingual education, interactive experiments, reproducible benchmarks and emerging research" width="100%"></a>
+<a href="https://javad-chaharlang.github.io/quantum-signal-lab/"><img src="assets/quantum-signal-lab.webp" alt="Quantum Signal Lab — From classical signals to quantum intelligence. Bilingual education and reproducible research." width="100%"></a>
 
 <div align="center">
 
@@ -58,7 +62,7 @@ The roadmap documents these controlled simulator studies, including the assumpti
 
 ## Featured research software — EJRIS
 
-### [EJRIS · Extensible Research Intelligence System](https://github.com/javad-chaharlang/EJRIS)
+<a href="https://github.com/javad-chaharlang/EJRIS"><img src="assets/ejris-banner.webp" alt="EJRIS — Extensible Research Intelligence System. AI-assisted scholarly workflows." width="100%"></a>
 
 EJRIS is an extensible, local-first research intelligence framework that combines governed agentic AI, scientific evidence management, deterministic document processing and researcher-controlled decision workflows. Its first specialist application, **Scholarly Revision Studio**, supports peer-review manuscript revision, linking reviewer comments to proposed changes, evidence, author decisions, quality checks and response letters.
 
